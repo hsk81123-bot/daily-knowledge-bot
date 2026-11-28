@@ -413,6 +413,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-11-28-battery-electrochemistry.json"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "battery-interface",
+      "concept": "고체전해질/전극 계면의 공간전하층",
+      "title": "공간전하층: 고체끼리 맞닿을 때 생기는 리튬 결핍층",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-11-29-battery-interface.json"
     }
   ],
   "telegram_offset": 814324503
