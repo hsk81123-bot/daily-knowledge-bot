@@ -422,6 +422,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-11-29-battery-interface.json"
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "ai-ontology",
+      "concept": "SKOS와 용어 체계",
+      "title": "SKOS: 엄격한 논리 없이 용어 체계를 웹에 올리기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-11-30-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
