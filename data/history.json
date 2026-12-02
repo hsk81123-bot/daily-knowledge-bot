@@ -440,6 +440,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-01-ai-llm.json"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "battery-interface",
+      "concept": "계면 저항의 분리와 해석",
+      "title": "계면 저항 분리: 어떤 저항이 얼마나 큰지 나누어 보기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-02-battery-interface.json"
     }
   ],
   "telegram_offset": 814324503
