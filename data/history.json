@@ -449,6 +449,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-02-battery-interface.json"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "ai-ontology",
+      "concept": "온톨로지 정렬(alignment)",
+      "title": "온톨로지 정렬: 서로 다른 개념 체계 사이에 다리 놓기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-03-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
