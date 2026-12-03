@@ -458,6 +458,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-03-ai-ontology.json"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "battery-electrochemistry",
+      "concept": "C-rate와 율속 특성",
+      "title": "C-rate: 1시간에 다 쓰는 전류가 1C",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-04-battery-electrochemistry.json"
     }
   ],
   "telegram_offset": 814324503
