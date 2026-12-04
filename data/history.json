@@ -467,6 +467,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-04-battery-electrochemistry.json"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "battery-materials",
+      "concept": "황화물·산화물 고체 전해질",
+      "title": "고체 전해질: 황화물은 빠르고 무르며, 산화물은 단단하고 안정하다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-05-battery-materials.json"
     }
   ],
   "telegram_offset": 814324503
