@@ -476,6 +476,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-05-battery-materials.json"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "ai-ontology",
+      "concept": "온톨로지란 무엇인가(개념화의 명세)",
+      "title": "온톨로지: 한 분야의 개념과 관계를 컴퓨터가 읽게 정리한 것",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-06-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
