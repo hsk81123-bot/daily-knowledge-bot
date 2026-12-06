@@ -485,6 +485,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-06-ai-ontology.json"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "ai-llm",
+      "concept": "다음 토큰 예측과 사전학습",
+      "title": "사전학습: 다음 토큰 하나를 맞히는 단순한 목표의 힘",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-07-ai-llm.json"
     }
   ],
   "telegram_offset": 814324503
