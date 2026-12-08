@@ -494,6 +494,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-07-ai-llm.json"
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "battery-materials",
+      "concept": "고니켈 양극의 상전이와 산소 방출",
+      "title": "고니켈 양극의 표면 상전이와 산소 방출",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-08-battery-materials.json"
     }
   ],
   "telegram_offset": 814324503
