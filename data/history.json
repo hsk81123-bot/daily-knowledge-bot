@@ -503,6 +503,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-08-battery-materials.json"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "ai-ontology",
+      "concept": "SHACL로 데이터 검증하기",
+      "title": "SHACL: 그래프 데이터의 모양을 검사하는 규칙",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-09-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
