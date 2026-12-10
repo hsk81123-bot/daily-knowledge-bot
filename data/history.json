@@ -512,6 +512,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-09-ai-ontology.json"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "battery-electrochemistry",
+      "concept": "뉴먼(Doyle-Fuller-Newman) 모델의 기본 가정",
+      "title": "DFN 모델: 다공성 전극을 1차원 + 입자로 나눠 보기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-10-battery-electrochemistry.json"
     }
   ],
   "telegram_offset": 814324503
