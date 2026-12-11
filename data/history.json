@@ -521,6 +521,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-10-battery-electrochemistry.json"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "battery-analysis",
+      "concept": "X선 흡수 분광법(XANES/EXAFS)",
+      "title": "XAS: 원소별 산화수와 주변 구조를 골라 본다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-11-battery-analysis.json"
     }
   ],
   "telegram_offset": 814324503
