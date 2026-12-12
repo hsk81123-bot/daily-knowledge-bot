@@ -530,6 +530,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-11-battery-analysis.json"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "ai-machine-learning",
+      "concept": "L1·L2 정규화",
+      "title": "L1·L2 정규화: 가중치에 벌점을 매겨 과적합을 막는다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-12-ai-machine-learning.json"
     }
   ],
   "telegram_offset": 814324503
