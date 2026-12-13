@@ -539,6 +539,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-12-ai-machine-learning.json"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "ai-ontology",
+      "concept": "RDF 트리플과 URI",
+      "title": "RDF 트리플: 모든 사실을 '주어-술어-목적어'로",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-13-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
