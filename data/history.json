@@ -548,6 +548,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-13-ai-ontology.json"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "ai-llm",
+      "concept": "도구 사용과 LLM 에이전트",
+      "title": "LLM 에이전트: 생각하고, 도구를 쓰고, 결과를 보고 다시 생각한다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-14-ai-llm.json"
     }
   ],
   "telegram_offset": 814324503
