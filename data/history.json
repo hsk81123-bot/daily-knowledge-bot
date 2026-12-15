@@ -557,6 +557,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-14-ai-llm.json"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "battery-analysis",
+      "concept": "전기화학 임피던스 분광법(EIS)과 등가회로",
+      "title": "EIS: 주파수를 바꿔 가며 저항을 분해한다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-15-battery-analysis.json"
     }
   ],
   "telegram_offset": 814324503
