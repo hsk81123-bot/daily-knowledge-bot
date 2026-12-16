@@ -575,6 +575,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-16-battery-materials.json"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "battery-interface",
+      "concept": "전이금속 용출과 크로스토크",
+      "title": "전이금속 용출: 양극에서 녹아 음극을 망가뜨린다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-17-battery-interface.json"
     }
   ],
   "telegram_offset": 814324503
