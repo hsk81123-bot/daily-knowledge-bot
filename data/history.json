@@ -566,6 +566,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-15-battery-analysis.json"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "battery-materials",
+      "concept": "스피넬 LMO 양극재",
+      "title": "스피넬 LMO: 3차원 통로로 빠르지만 망간 용출이 약점",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-16-battery-materials.json"
     }
   ],
   "telegram_offset": 814324503
