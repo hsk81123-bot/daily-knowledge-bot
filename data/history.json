@@ -584,6 +584,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-17-battery-interface.json"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "ai-machine-learning",
+      "concept": "k-means와 군집 평가",
+      "title": "k-means: 가장 가까운 중심으로 묶기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-18-ai-machine-learning.json"
     }
   ],
   "telegram_offset": 814324503
