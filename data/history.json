@@ -593,6 +593,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-18-ai-machine-learning.json"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "battery-electrochemistry",
+      "concept": "타펠 식과 타펠 기울기",
+      "title": "타펠 식: 로그 그래프에서 반응 속도 읽기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-19-battery-electrochemistry.json"
     }
   ],
   "telegram_offset": 814324503
