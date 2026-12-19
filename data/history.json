@@ -602,6 +602,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-19-battery-electrochemistry.json"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "ai-llm",
+      "concept": "RAG(검색 증강 생성)",
+      "title": "RAG: 답하기 전에 먼저 찾아본다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-20-ai-llm.json"
     }
   ],
   "telegram_offset": 814324503
