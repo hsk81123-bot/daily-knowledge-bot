@@ -611,6 +611,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-20-ai-llm.json"
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "ai-machine-learning",
+      "concept": "결정 트리와 랜덤 포레스트",
+      "title": "결정 트리와 랜덤 포레스트: 질문을 이어 가며 나누고, 여러 나무로 투표한다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-21-ai-machine-learning.json"
     }
   ],
   "telegram_offset": 814324503
