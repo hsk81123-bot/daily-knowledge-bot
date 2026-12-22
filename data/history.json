@@ -629,6 +629,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-22-ai-ontology.json"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "ai-deep-learning",
+      "concept": "RNN과 LSTM",
+      "title": "RNN과 LSTM: 순서가 있는 데이터를 기억하며 읽는다",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-23-ai-deep-learning.json"
     }
   ],
   "telegram_offset": 814324503
