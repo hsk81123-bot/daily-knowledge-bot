@@ -638,6 +638,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-23-ai-deep-learning.json"
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "battery-interface",
+      "concept": "리튬 도금(lithium plating)",
+      "title": "리튬 도금: 급속·저온 충전의 숨은 적",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-24-battery-interface.json"
     }
   ],
   "telegram_offset": 814324503
