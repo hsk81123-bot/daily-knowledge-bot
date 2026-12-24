@@ -647,6 +647,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-24-battery-interface.json"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "ai-machine-learning",
+      "concept": "주성분 분석(PCA)",
+      "title": "PCA: 데이터가 가장 많이 퍼진 방향 찾기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-25-ai-machine-learning.json"
     }
   ],
   "telegram_offset": 814324503
