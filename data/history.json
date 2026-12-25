@@ -656,6 +656,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-25-ai-machine-learning.json"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "ai-ontology",
+      "concept": "RDFS와 OWL",
+      "title": "RDFS와 OWL: 트리플에 의미 규칙을 더하는 언어",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-26-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
