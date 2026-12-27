@@ -674,6 +674,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-27-ai-deep-learning.json"
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "battery-materials",
+      "concept": "리튬-황 배터리와 폴리설파이드 셔틀",
+      "title": "리튬-황 전지: 황의 큰 용량과 폴리설파이드 셔틀",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-28-battery-materials.json"
     }
   ],
   "telegram_offset": 814324503
