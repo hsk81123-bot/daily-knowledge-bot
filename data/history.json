@@ -683,6 +683,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-28-battery-materials.json"
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "ai-machine-learning",
+      "concept": "특성 공학과 특성 중요도(SHAP)",
+      "title": "특성 공학과 SHAP: 좋은 입력을 만들고, 모델의 판단을 나눠 보기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-29-ai-machine-learning.json"
     }
   ],
   "telegram_offset": 814324503
