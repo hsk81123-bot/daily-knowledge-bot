@@ -692,6 +692,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-29-ai-machine-learning.json"
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "battery-analysis",
+      "concept": "XRD와 operando XRD",
+      "title": "XRD: 결정 구조의 변화를 실시간으로 보기",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-30-battery-analysis.json"
     }
   ],
   "telegram_offset": 814324503
