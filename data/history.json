@@ -701,6 +701,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-30-battery-analysis.json"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "ai-llm",
+      "concept": "컨텍스트 윈도와 KV 캐시",
+      "title": "컨텍스트 윈도와 KV 캐시: LLM이 한 번에 보는 범위와 그 비용",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2026-12-31-ai-llm.json"
     }
   ],
   "telegram_offset": 814324503
