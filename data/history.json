@@ -710,6 +710,15 @@
       "source": "library",
       "trigger": "daily",
       "file": "lessons/2026-12-31-ai-llm.json"
+    },
+    {
+      "date": "2027-01-01",
+      "topic": "ai-ontology",
+      "concept": "기술 논리(description logic)",
+      "title": "기술 논리: OWL 뒤에 있는 수학",
+      "source": "library",
+      "trigger": "daily",
+      "file": "lessons/2027-01-01-ai-ontology.json"
     }
   ],
   "telegram_offset": 814324503
